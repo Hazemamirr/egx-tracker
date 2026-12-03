@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:11:54+00:00",
+  "updated_at": "2026-12-03T07:41:05+00:00",
   "session_date": "2026-12-01",
   "demo": false,
   "stocks": [
@@ -117,7 +117,11 @@
       "symbol": "ORWE.CA",
       "name": "Oriental Weavers",
       "name_ar": "السجاد الشرقية",
-      "error": "only 0 daily bar(s) available"
+      "price": 24.37,
+      "prev_close": 24.56,
+      "change_pct": -0.77,
+      "volume": 309372,
+      "session_date": "2026-12-01"
     },
     {
       "symbol": "EFID.CA",
@@ -263,11 +267,7 @@
       "symbol": "AMOC.CA",
       "name": "Alexandria Mineral Oils",
       "name_ar": "الإسكندرية لتصنيع الزيوت المعدنية",
-      "price": 12.05,
-      "prev_close": 12.01,
-      "change_pct": 0.33,
-      "volume": 5865883,
-      "session_date": "2026-12-01"
+      "error": "only 0 daily bar(s) available"
     },
     {
       "symbol": "SPMD.CA",
