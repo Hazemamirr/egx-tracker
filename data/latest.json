@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:58:33+00:00",
+  "updated_at": "2026-12-05T15:44:08+00:00",
   "session_date": "2026-12-03",
   "demo": false,
   "stocks": [
@@ -177,11 +177,7 @@
       "symbol": "RMDA.CA",
       "name": "Rameda Pharmaceuticals",
       "name_ar": "راميدا",
-      "price": 5.1,
-      "prev_close": 5.18,
-      "change_pct": -1.54,
-      "volume": 1555357,
-      "session_date": "2026-12-03"
+      "error": "only 0 daily bar(s) available"
     },
     {
       "symbol": "MCQE.CA",
