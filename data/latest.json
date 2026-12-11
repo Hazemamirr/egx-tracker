@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:18:12+00:00",
+  "updated_at": "2026-12-11T23:41:06+00:00",
   "session_date": "2026-12-10",
   "demo": false,
   "stocks": [
@@ -167,7 +167,11 @@
       "symbol": "EGAL.CA",
       "name": "Egypt Aluminum",
       "name_ar": "مصر للألومنيوم",
-      "error": "only 0 daily bar(s) available"
+      "price": 288.19,
+      "prev_close": 288.39,
+      "change_pct": -0.07,
+      "volume": 70963,
+      "session_date": "2026-12-10"
     },
     {
       "symbol": "RMDA.CA",
