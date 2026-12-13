@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:41:06+00:00",
+  "updated_at": "2026-12-13T21:51:11+00:00",
   "session_date": "2026-12-10",
   "demo": false,
   "stocks": [
@@ -267,11 +267,7 @@
       "symbol": "AMOC.CA",
       "name": "Alexandria Mineral Oils",
       "name_ar": "الإسكندرية لتصنيع الزيوت المعدنية",
-      "price": 11.29,
-      "prev_close": 11.37,
-      "change_pct": -0.7,
-      "volume": 4495327,
-      "session_date": "2026-12-10"
+      "error": "only 0 daily bar(s) available"
     },
     {
       "symbol": "SPMD.CA",
