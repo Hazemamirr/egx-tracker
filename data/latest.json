@@ -1,817 +1,817 @@
 {
-  "updated_at": "2026-12-14T08:03:58+00:00",
-  "session_date": "2026-12-10",
+  "updated_at": "2026-12-15T02:00:33+00:00",
+  "session_date": "2026-12-13",
   "demo": false,
   "stocks": [
     {
       "symbol": "COMI.CA",
       "name": "Commercial International Bank",
       "name_ar": "البنك التجاري الدولي",
-      "price": 125.5,
-      "prev_close": 125.97,
-      "change_pct": -0.37,
-      "volume": 1347001,
-      "session_date": "2026-12-10"
+      "price": 124.8,
+      "prev_close": 125.5,
+      "change_pct": -0.56,
+      "volume": 220507,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "HRHO.CA",
       "name": "EFG Hermes Holding",
       "name_ar": "المجموعة المالية هيرميس",
-      "price": 26.4,
-      "prev_close": 26.61,
-      "change_pct": -0.79,
-      "volume": 2186855,
-      "session_date": "2026-12-10"
+      "price": 25.16,
+      "prev_close": 26.4,
+      "change_pct": -4.7,
+      "volume": 7207301,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SWDY.CA",
       "name": "Elsewedy Electric",
       "name_ar": "السويدي إليكتريك",
-      "price": 114.0,
-      "prev_close": 114.59,
-      "change_pct": -0.51,
-      "volume": 118409,
-      "session_date": "2026-12-10"
+      "price": 111.5,
+      "prev_close": 114.0,
+      "change_pct": -2.19,
+      "volume": 149737,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ETEL.CA",
       "name": "Telecom Egypt",
       "name_ar": "المصرية للاتصالات",
-      "price": 135.02,
-      "prev_close": 137.99,
-      "change_pct": -2.15,
-      "volume": 2078319,
-      "session_date": "2026-12-10"
+      "price": 132.65,
+      "prev_close": 135.02,
+      "change_pct": -1.76,
+      "volume": 447466,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ABUK.CA",
       "name": "Abou Kir Fertilizers",
       "name_ar": "أبوقير للأسمدة",
-      "price": 68.79,
-      "prev_close": 68.12,
-      "change_pct": 0.98,
-      "volume": 854059,
-      "session_date": "2026-12-10"
+      "price": 68.5,
+      "prev_close": 68.79,
+      "change_pct": -0.42,
+      "volume": 415864,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ADIB.CA",
       "name": "Abu Dhabi Islamic Bank Egypt",
       "name_ar": "بنك أبوظبي الإسلامي مصر",
-      "price": 46.8,
-      "prev_close": 46.7,
-      "change_pct": 0.21,
-      "volume": 287363,
-      "session_date": "2026-12-10"
+      "price": 46.0,
+      "prev_close": 46.8,
+      "change_pct": -1.71,
+      "volume": 357081,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "OIH.CA",
       "name": "Orascom Investment Holding",
       "name_ar": "أوراسكوم للاستثمار القابضة",
-      "price": 1.57,
-      "prev_close": 1.56,
-      "change_pct": 0.64,
-      "volume": 14352467,
-      "session_date": "2026-12-10"
+      "price": 1.54,
+      "prev_close": 1.57,
+      "change_pct": -1.91,
+      "volume": 12541731,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ORHD.CA",
       "name": "Orascom Development Egypt",
       "name_ar": "أوراسكوم للتنمية مصر",
-      "price": 10.65,
-      "prev_close": 10.72,
-      "change_pct": -0.65,
-      "volume": 4477482,
-      "session_date": "2026-12-10"
+      "price": 10.45,
+      "prev_close": 10.65,
+      "change_pct": -1.88,
+      "volume": 5433293,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CLHO.CA",
       "name": "Cleopatra Hospital Company",
       "name_ar": "مستشفى كليوباترا",
-      "price": 13.0,
-      "prev_close": 13.15,
-      "change_pct": -1.14,
-      "volume": 1401866,
-      "session_date": "2026-12-10"
+      "price": 12.83,
+      "prev_close": 13.0,
+      "change_pct": -1.31,
+      "volume": 624804,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "PHDC.CA",
       "name": "Palm Hills Developments",
       "name_ar": "بالم هيلز للتعمير",
-      "price": 11.19,
-      "prev_close": 11.3,
-      "change_pct": -0.97,
-      "volume": 3889173,
-      "session_date": "2026-12-10"
+      "price": 11.27,
+      "prev_close": 11.19,
+      "change_pct": 0.71,
+      "volume": 5306040,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "JUFO.CA",
       "name": "Juhayna Food Industries",
       "name_ar": "جهينة للصناعات الغذائية",
-      "price": 21.98,
-      "prev_close": 21.77,
-      "change_pct": 0.96,
-      "volume": 1116566,
-      "session_date": "2026-12-10"
+      "price": 21.75,
+      "prev_close": 21.98,
+      "change_pct": -1.05,
+      "volume": 369848,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ORWE.CA",
       "name": "Oriental Weavers",
       "name_ar": "السجاد الشرقية",
-      "price": 23.49,
-      "prev_close": 23.35,
-      "change_pct": 0.6,
-      "volume": 1389051,
-      "session_date": "2026-12-10"
+      "price": 23.16,
+      "prev_close": 23.49,
+      "change_pct": -1.4,
+      "volume": 529297,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EFID.CA",
       "name": "Edita Food Industries",
       "name_ar": "إيديتا للصناعات الغذائية",
-      "price": 21.3,
+      "price": 21.03,
       "prev_close": 21.3,
-      "change_pct": 0.0,
-      "volume": 933108,
-      "session_date": "2026-12-10"
+      "change_pct": -1.27,
+      "volume": 1282393,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EFIH.CA",
       "name": "e-finance Investment Group",
       "name_ar": "إي فاينانس للاستثمارات المالية والرقمية",
-      "price": 24.08,
-      "prev_close": 24.0,
-      "change_pct": 0.33,
-      "volume": 694311,
-      "session_date": "2026-12-10"
+      "price": 23.1,
+      "prev_close": 24.08,
+      "change_pct": -4.07,
+      "volume": 703441,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ISPH.CA",
       "name": "Ibnsina Pharma",
       "name_ar": "ابن سينا فارما",
-      "price": 9.88,
-      "prev_close": 10.26,
-      "change_pct": -3.7,
-      "volume": 8427622,
-      "session_date": "2026-12-10"
+      "price": 9.59,
+      "prev_close": 9.88,
+      "change_pct": -2.94,
+      "volume": 4181621,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "HELI.CA",
       "name": "Heliopolis Housing",
       "name_ar": "مصر الجديدة للإسكان",
-      "price": 6.4,
-      "prev_close": 6.47,
-      "change_pct": -1.08,
-      "volume": 3618075,
-      "session_date": "2026-12-10"
+      "price": 6.31,
+      "prev_close": 6.4,
+      "change_pct": -1.41,
+      "volume": 3149739,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EGAL.CA",
       "name": "Egypt Aluminum",
       "name_ar": "مصر للألومنيوم",
-      "price": 288.19,
-      "prev_close": 288.39,
-      "change_pct": -0.07,
-      "volume": 70963,
-      "session_date": "2026-12-10"
+      "price": 286.0,
+      "prev_close": 288.19,
+      "change_pct": -0.76,
+      "volume": 73144,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "RMDA.CA",
       "name": "Rameda Pharmaceuticals",
       "name_ar": "راميدا",
-      "price": 5.08,
-      "prev_close": 5.1,
-      "change_pct": -0.39,
-      "volume": 1069792,
-      "session_date": "2026-12-10"
+      "price": 5.03,
+      "prev_close": 5.08,
+      "change_pct": -0.98,
+      "volume": 1889940,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "MCQE.CA",
       "name": "Misr Cement Qena",
       "name_ar": "مصر لاسمنت قنا",
-      "price": 174.1,
-      "prev_close": 174.25,
-      "change_pct": -0.09,
-      "volume": 63842,
-      "session_date": "2026-12-10"
+      "price": 170.1,
+      "prev_close": 174.1,
+      "change_pct": -2.3,
+      "volume": 52725,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CCAP.CA",
       "name": "Qalaa Holdings",
       "name_ar": "قلعة القابضة",
-      "price": 5.31,
-      "prev_close": 5.33,
-      "change_pct": -0.38,
-      "volume": 21153597,
-      "session_date": "2026-12-10"
+      "price": 5.76,
+      "prev_close": 5.31,
+      "change_pct": 8.47,
+      "volume": 168793943,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "FWRY.CA",
       "name": "Fawry for Banking Technology",
       "name_ar": "فوري لتكنولوجيا البنوك والمدفوعات",
-      "price": 18.5,
-      "prev_close": 18.49,
-      "change_pct": 0.05,
-      "volume": 2815654,
-      "session_date": "2026-12-10"
+      "price": 17.97,
+      "prev_close": 18.5,
+      "change_pct": -2.86,
+      "volume": 1873552,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "TMGH.CA",
       "name": "Talaat Moustafa Group Holding",
       "name_ar": "مجموعة طلعت مصطفى",
-      "price": 87.65,
-      "prev_close": 88.3,
-      "change_pct": -0.74,
-      "volume": 1265352,
-      "session_date": "2026-12-10"
+      "price": 86.05,
+      "prev_close": 87.65,
+      "change_pct": -1.83,
+      "volume": 1047940,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EMFD.CA",
       "name": "Emaar Misr for Development",
       "name_ar": "إعمار مصر للتنمية",
-      "price": 12.33,
-      "prev_close": 12.4,
-      "change_pct": -0.56,
-      "volume": 348528,
-      "session_date": "2026-12-10"
+      "price": 12.28,
+      "prev_close": 12.33,
+      "change_pct": -0.41,
+      "volume": 1662768,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SKPC.CA",
       "name": "Sidi Kerir Petrochemicals",
       "name_ar": "سيدي كرير للبتروكيماويات",
-      "price": 14.5,
-      "prev_close": 14.6,
-      "change_pct": -0.68,
-      "volume": 3712595,
-      "session_date": "2026-12-10"
+      "price": 14.74,
+      "prev_close": 14.5,
+      "change_pct": 1.66,
+      "volume": 3787926,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "GBCO.CA",
       "name": "GB Corp",
       "name_ar": "جي بي كورب",
-      "price": 20.45,
-      "prev_close": 20.4,
-      "change_pct": 0.25,
-      "volume": 4340471,
-      "session_date": "2026-12-10"
+      "price": 19.9,
+      "prev_close": 20.45,
+      "change_pct": -2.69,
+      "volume": 2984128,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EAST.CA",
       "name": "Eastern Company (Tobacco)",
       "name_ar": "الشرقية للدخان",
-      "price": 33.81,
-      "prev_close": 34.01,
-      "change_pct": -0.59,
-      "volume": 1112247,
-      "session_date": "2026-12-10"
+      "price": 33.95,
+      "prev_close": 33.81,
+      "change_pct": 0.41,
+      "volume": 179914,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "AMOC.CA",
       "name": "Alexandria Mineral Oils",
       "name_ar": "الإسكندرية لتصنيع الزيوت المعدنية",
-      "price": 11.29,
-      "prev_close": 11.37,
-      "change_pct": -0.7,
-      "volume": 4495327,
-      "session_date": "2026-12-10"
+      "price": 11.03,
+      "prev_close": 11.29,
+      "change_pct": -2.3,
+      "volume": 5241307,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SPMD.CA",
       "name": "Speed Medical",
       "name_ar": "سبيد ميديكال",
-      "price": 0.326,
-      "prev_close": 0.312,
-      "change_pct": 4.49,
-      "volume": 44671458,
-      "session_date": "2026-12-10"
+      "price": 0.315,
+      "prev_close": 0.326,
+      "change_pct": -3.37,
+      "volume": 9330100,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CERA.CA",
       "name": "Arab Ceramics (Aracemco)",
       "name_ar": "العربية للسيراميك - أراسيمكو",
-      "price": 0.99,
+      "price": 0.961,
       "prev_close": 0.99,
-      "change_pct": 0.0,
-      "volume": 12150678,
-      "session_date": "2026-12-10"
+      "change_pct": -2.93,
+      "volume": 9744468,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "GDWA.CA",
       "name": "Gadwa for Industrial Development",
       "name_ar": "جدوى للتنمية الصناعية",
-      "price": 0.51,
-      "prev_close": 0.517,
-      "change_pct": -1.35,
-      "volume": 6648507,
-      "session_date": "2026-12-10"
+      "price": 0.508,
+      "prev_close": 0.51,
+      "change_pct": -0.39,
+      "volume": 3556563,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "BTFH.CA",
       "name": "Beltone Holding",
       "name_ar": "بلتون القابضة",
-      "price": 2.18,
-      "prev_close": 2.19,
-      "change_pct": -0.46,
-      "volume": 11094702,
-      "session_date": "2026-12-10"
+      "price": 2.15,
+      "prev_close": 2.18,
+      "change_pct": -1.38,
+      "volume": 15714930,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "GGCC.CA",
       "name": "Giza General Contracting & Real Estate Investment",
       "name_ar": "جيزة العامة للمقاولات والاستثمار العقاري",
       "price": 0.5,
-      "prev_close": 0.498,
-      "change_pct": 0.4,
-      "volume": 13369181,
-      "session_date": "2026-12-10"
+      "prev_close": 0.5,
+      "change_pct": 0.0,
+      "volume": 7386939,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "UEGC.CA",
       "name": "Upper Egypt Contracting (El Saeed)",
       "name_ar": "الصعيد العامة للمقاولات والاستثمار العقاري",
-      "price": 1.39,
-      "prev_close": 1.38,
-      "change_pct": 0.72,
-      "volume": 6389293,
-      "session_date": "2026-12-10"
+      "price": 1.37,
+      "prev_close": 1.39,
+      "change_pct": -1.44,
+      "volume": 8967520,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ZMID.CA",
       "name": "Zahraa El Maadi Investment & Development",
       "name_ar": "زهراء المعادي للاستثمار والتعمير",
-      "price": 6.48,
-      "prev_close": 6.61,
-      "change_pct": -1.97,
-      "volume": 4471823,
-      "session_date": "2026-12-10"
+      "price": 6.26,
+      "prev_close": 6.48,
+      "change_pct": -3.4,
+      "volume": 5967757,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "NCCW.CA",
       "name": "Nasr Company for Civil Works",
       "name_ar": "النصر للأعمال المدنية",
-      "price": 5.55,
-      "prev_close": 5.45,
-      "change_pct": 1.83,
-      "volume": 4845939,
-      "session_date": "2026-12-10"
+      "price": 5.59,
+      "prev_close": 5.55,
+      "change_pct": 0.72,
+      "volume": 3751327,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "MASR.CA",
       "name": "Madinet Masr for Housing & Development",
       "name_ar": "مدينة مصر للإسكان والتعمير",
-      "price": 6.28,
-      "prev_close": 6.25,
-      "change_pct": 0.48,
-      "volume": 1599492,
-      "session_date": "2026-12-10"
+      "price": 6.19,
+      "prev_close": 6.28,
+      "change_pct": -1.43,
+      "volume": 1426578,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ELKA.CA",
       "name": "Cairo for Housing & Development",
       "name_ar": "القاهرة للإسكان والتعمير",
-      "price": 1.42,
-      "prev_close": 1.4,
-      "change_pct": 1.43,
-      "volume": 3005899,
-      "session_date": "2026-12-10"
+      "price": 1.38,
+      "prev_close": 1.42,
+      "change_pct": -2.82,
+      "volume": 3472872,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SVCE.CA",
       "name": "South Valley Cement",
       "name_ar": "أسمنت جنوب الوادي",
-      "price": 8.63,
-      "prev_close": 8.66,
-      "change_pct": -0.35,
-      "volume": 2329581,
-      "session_date": "2026-12-10"
+      "price": 8.5,
+      "prev_close": 8.63,
+      "change_pct": -1.51,
+      "volume": 4943053,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "AMER.CA",
       "name": "Amer Group Holding",
       "name_ar": "مجموعة عامر القابضة",
-      "price": 3.79,
-      "prev_close": 3.78,
-      "change_pct": 0.26,
-      "volume": 13196086,
-      "session_date": "2026-12-10"
+      "price": 3.68,
+      "prev_close": 3.79,
+      "change_pct": -2.9,
+      "volume": 8272505,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CCRS.CA",
       "name": "Gulf Canadian for Arab Real Estate Investment",
       "name_ar": "الخليجية الكندية للاستثمار العقاري العربي",
-      "price": 2.4,
-      "prev_close": 2.33,
-      "change_pct": 3.0,
-      "volume": 15199905,
-      "session_date": "2026-12-10"
+      "price": 2.56,
+      "prev_close": 2.4,
+      "change_pct": 6.67,
+      "volume": 20746991,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ATQA.CA",
       "name": "Misr National Steel (Ataqa)",
       "name_ar": "مصر الوطنية للصلب - عتاقة",
-      "price": 9.68,
-      "prev_close": 9.61,
-      "change_pct": 0.73,
-      "volume": 2220306,
-      "session_date": "2026-12-10"
+      "price": 9.49,
+      "prev_close": 9.68,
+      "change_pct": -1.96,
+      "volume": 1242418,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EGCH.CA",
       "name": "Egyptian Chemical Industries (Kima)",
       "name_ar": "المصرية للصناعات الكيماوية - كيما",
-      "price": 9.81,
-      "prev_close": 9.82,
-      "change_pct": -0.1,
-      "volume": 973718,
-      "session_date": "2026-12-10"
+      "price": 9.79,
+      "prev_close": 9.81,
+      "change_pct": -0.2,
+      "volume": 1074167,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "TALM.CA",
       "name": "Taaleem Management Services",
       "name_ar": "تعليم لخدمات الإدارة",
-      "price": 20.01,
-      "prev_close": 19.93,
-      "change_pct": 0.4,
-      "volume": 195251,
-      "session_date": "2026-12-10"
+      "price": 19.99,
+      "prev_close": 20.01,
+      "change_pct": -0.1,
+      "volume": 123011,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ADPC.CA",
       "name": "Arab Dairy Products (Panda)",
       "name_ar": "العربية لمنتجات الألبان - باندا",
-      "price": 2.9,
-      "prev_close": 2.92,
-      "change_pct": -0.68,
-      "volume": 549399,
-      "session_date": "2026-12-10"
+      "price": 2.85,
+      "prev_close": 2.9,
+      "change_pct": -1.72,
+      "volume": 915940,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "RAYA.CA",
       "name": "Raya Holding for Financial Investments",
       "name_ar": "راية القابضة للاستثمارات المالية",
-      "price": 6.45,
-      "prev_close": 6.35,
-      "change_pct": 1.57,
-      "volume": 5417897,
-      "session_date": "2026-12-10"
+      "price": 6.25,
+      "prev_close": 6.45,
+      "change_pct": -3.1,
+      "volume": 2561630,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ODIN.CA",
       "name": "Odin Investments",
       "name_ar": "أودين للاستثمارات",
-      "price": 2.07,
-      "prev_close": 2.09,
-      "change_pct": -0.96,
-      "volume": 450064,
-      "session_date": "2026-12-10"
+      "price": 2.01,
+      "prev_close": 2.07,
+      "change_pct": -2.9,
+      "volume": 1023418,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "MFPC.CA",
       "name": "Misr Fertilizers Production (MOPCO)",
       "name_ar": "موبكو - مصر لإنتاج الأسمدة",
-      "price": 37.05,
-      "prev_close": 36.55,
-      "change_pct": 1.37,
-      "volume": 1549164,
-      "session_date": "2026-12-10"
+      "price": 36.9,
+      "prev_close": 37.05,
+      "change_pct": -0.4,
+      "volume": 1177843,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EGTS.CA",
       "name": "Egyptian Resorts Company",
       "name_ar": "المصرية للمنتجعات السياحية",
-      "price": 12.43,
-      "prev_close": 12.49,
-      "change_pct": -0.48,
-      "volume": 1029979,
-      "session_date": "2026-12-10"
+      "price": 12.01,
+      "prev_close": 12.43,
+      "change_pct": -3.38,
+      "volume": 1734775,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ISMQ.CA",
       "name": "Iron & Steel for Mines & Quarries",
       "name_ar": "الحديد والصلب للمناجم والمحاجر",
-      "price": 6.73,
-      "prev_close": 6.72,
-      "change_pct": 0.15,
-      "volume": 614861,
-      "session_date": "2026-12-10"
+      "price": 6.61,
+      "prev_close": 6.73,
+      "change_pct": -1.78,
+      "volume": 1008580,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "OCDI.CA",
       "name": "SODIC (Sixth of October Development)",
       "name_ar": "السادس من أكتوبر للتنمية والاستثمار - سوديك",
-      "price": 25.0,
-      "prev_close": 24.98,
-      "change_pct": 0.08,
-      "volume": 663772,
-      "session_date": "2026-12-10"
+      "price": 24.5,
+      "prev_close": 25.0,
+      "change_pct": -2.0,
+      "volume": 412374,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "MTIE.CA",
       "name": "MM Group for Industry & International Trade",
       "name_ar": "إم إم جروب للصناعة والتجارة العالمية",
-      "price": 6.84,
-      "prev_close": 6.48,
-      "change_pct": 5.56,
-      "volume": 23829477,
-      "session_date": "2026-12-10"
+      "price": 6.87,
+      "prev_close": 6.84,
+      "change_pct": 0.44,
+      "volume": 8151662,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ELSH.CA",
       "name": "Al Shams Housing & Urbanization",
       "name_ar": "الشمس للإسكان والتعمير",
-      "price": 10.43,
-      "prev_close": 10.67,
-      "change_pct": -2.25,
-      "volume": 1809799,
-      "session_date": "2026-12-10"
+      "price": 10.32,
+      "prev_close": 10.43,
+      "change_pct": -1.05,
+      "volume": 267643,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ACGC.CA",
       "name": "Arabia Cotton Ginning",
       "name_ar": "العربية لحليج الأقطان",
-      "price": 13.69,
-      "prev_close": 13.55,
-      "change_pct": 1.03,
-      "volume": 393882,
-      "session_date": "2026-12-10"
+      "price": 13.58,
+      "prev_close": 13.69,
+      "change_pct": -0.8,
+      "volume": 173078,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "PRMH.CA",
       "name": "Prime Holding",
       "name_ar": "برايم القابضة",
-      "price": 2.0,
-      "prev_close": 2.02,
-      "change_pct": -0.99,
-      "volume": 3777910,
-      "session_date": "2026-12-10"
+      "price": 1.94,
+      "prev_close": 2.0,
+      "change_pct": -3.0,
+      "volume": 2490439,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EXPA.CA",
       "name": "Export Development Bank of Egypt",
       "name_ar": "البنك المصري لتنمية الصادرات",
-      "price": 13.39,
-      "prev_close": 13.44,
-      "change_pct": -0.37,
-      "volume": 305964,
-      "session_date": "2026-12-10"
+      "price": 13.09,
+      "prev_close": 13.39,
+      "change_pct": -2.24,
+      "volume": 1868105,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "UNIT.CA",
       "name": "United Housing & Development",
       "name_ar": "المتحدة للإسكان والتعمير",
-      "price": 16.41,
+      "price": 16.01,
       "prev_close": 16.41,
-      "change_pct": 0.0,
-      "volume": 1048,
-      "session_date": "2026-12-10"
+      "change_pct": -2.44,
+      "volume": 104562,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CIRA.CA",
       "name": "Cairo for Investment & Real Estate Development",
       "name_ar": "القاهرة للاستثمار والتنمية العقارية",
-      "price": 38.07,
-      "prev_close": 38.35,
-      "change_pct": -0.73,
-      "volume": 45680,
-      "session_date": "2026-12-10"
+      "price": 37.22,
+      "prev_close": 38.07,
+      "change_pct": -2.23,
+      "volume": 139335,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "KZPC.CA",
       "name": "Kafr El Zayat Pesticides & Chemicals",
       "name_ar": "كفر الزيات للمبيدات والكيماويات",
-      "price": 10.0,
-      "prev_close": 9.92,
-      "change_pct": 0.81,
-      "volume": 893715,
-      "session_date": "2026-12-10"
+      "price": 9.77,
+      "prev_close": 10.0,
+      "change_pct": -2.3,
+      "volume": 430804,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ALCN.CA",
       "name": "Alexandria Containers & Cargo Handling",
       "name_ar": "الإسكندرية لتداول الحاويات والبضائع",
-      "price": 30.58,
-      "prev_close": 30.61,
-      "change_pct": -0.1,
-      "volume": 281914,
-      "session_date": "2026-12-10"
+      "price": 30.12,
+      "prev_close": 30.58,
+      "change_pct": -1.5,
+      "volume": 118521,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SAUD.CA",
       "name": "Al Baraka Bank Egypt",
       "name_ar": "بنك البركة مصر",
-      "price": 23.7,
-      "prev_close": 23.5,
-      "change_pct": 0.85,
-      "volume": 2456237,
-      "session_date": "2026-12-10"
+      "price": 23.6,
+      "prev_close": 23.7,
+      "change_pct": -0.42,
+      "volume": 267189,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ETRS.CA",
       "name": "Egytrans (Egyptian Transport & Commercial Services)",
       "name_ar": "المصرية لخدمات النقل والتجارة - إيجيترانس",
-      "price": 11.61,
-      "prev_close": 11.31,
-      "change_pct": 2.65,
-      "volume": 2399635,
-      "session_date": "2026-12-10"
+      "price": 11.6,
+      "prev_close": 11.61,
+      "change_pct": -0.09,
+      "volume": 902993,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "POUL.CA",
       "name": "Cairo Poultry",
       "name_ar": "القاهرة للدواجن",
-      "price": 6.61,
-      "prev_close": 6.53,
-      "change_pct": 1.23,
-      "volume": 12452876,
-      "session_date": "2026-12-10"
+      "price": 6.53,
+      "prev_close": 6.61,
+      "change_pct": -1.21,
+      "volume": 4344431,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "NINH.CA",
       "name": "Nozha International Hospital",
       "name_ar": "مستشفى النزهة الدولي",
-      "price": 14.17,
-      "prev_close": 14.18,
-      "change_pct": -0.07,
-      "volume": 126973,
-      "session_date": "2026-12-10"
+      "price": 13.94,
+      "prev_close": 14.17,
+      "change_pct": -1.62,
+      "volume": 1471168,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CANA.CA",
       "name": "Suez Canal Bank",
       "name_ar": "بنك قناة السويس",
-      "price": 32.72,
-      "prev_close": 32.76,
-      "change_pct": -0.12,
-      "volume": 209671,
-      "session_date": "2026-12-10"
+      "price": 32.66,
+      "prev_close": 32.72,
+      "change_pct": -0.18,
+      "volume": 441059,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "OLFI.CA",
       "name": "Obour Land for Food Industries",
       "name_ar": "العبور لتصنيع المواد الغذائية",
-      "price": 19.49,
-      "prev_close": 19.53,
-      "change_pct": -0.2,
-      "volume": 192638,
-      "session_date": "2026-12-10"
+      "price": 19.42,
+      "prev_close": 19.49,
+      "change_pct": -0.36,
+      "volume": 146409,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SCEM.CA",
       "name": "Sinai Cement",
       "name_ar": "أسمنت سيناء",
-      "price": 93.0,
-      "prev_close": 93.9,
-      "change_pct": -0.96,
-      "volume": 195850,
-      "session_date": "2026-12-10"
+      "price": 88.45,
+      "prev_close": 93.0,
+      "change_pct": -4.89,
+      "volume": 1024903,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "BINV.CA",
       "name": "B Investments Holding",
       "name_ar": "بي إنفستمنتس القابضة",
-      "price": 52.01,
-      "prev_close": 52.29,
-      "change_pct": -0.54,
-      "volume": 21318,
-      "session_date": "2026-12-10"
+      "price": 51.12,
+      "prev_close": 52.01,
+      "change_pct": -1.71,
+      "volume": 12738,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "IFAP.CA",
       "name": "International Company for Agricultural Crops",
       "name_ar": "الدولية للمحاصيل الزراعية",
-      "price": 16.05,
-      "prev_close": 15.94,
-      "change_pct": 0.69,
-      "volume": 118063,
-      "session_date": "2026-12-10"
+      "price": 16.57,
+      "prev_close": 16.05,
+      "change_pct": 3.24,
+      "volume": 1321743,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ELWA.CA",
       "name": "El Wadi for International Investment & Development",
       "name_ar": "الوادي للاستثمار والتنمية الدولية",
-      "price": 1.02,
-      "prev_close": 1.07,
-      "change_pct": -4.67,
-      "volume": 2498090,
-      "session_date": "2026-12-10"
+      "price": 0.97,
+      "prev_close": 1.02,
+      "change_pct": -4.9,
+      "volume": 2243503,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ENGC.CA",
       "name": "Industrial Engineering for Construction & Development (ICON)",
       "name_ar": "الهندسية الصناعية للتعمير - أيكون",
-      "price": 36.93,
-      "prev_close": 36.82,
-      "change_pct": 0.3,
-      "volume": 105225,
-      "session_date": "2026-12-10"
+      "price": 36.02,
+      "prev_close": 36.93,
+      "change_pct": -2.46,
+      "volume": 87201,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "IRON.CA",
       "name": "Egyptian Iron & Steel",
       "name_ar": "الحديد والصلب المصرية",
-      "price": 24.25,
-      "prev_close": 24.43,
-      "change_pct": -0.74,
-      "volume": 178698,
-      "session_date": "2026-12-10"
+      "price": 24.1,
+      "prev_close": 24.25,
+      "change_pct": -0.62,
+      "volume": 124648,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CICH.CA",
       "name": "CI Capital Holding",
       "name_ar": "سي آي كابيتال القابضة",
-      "price": 9.99,
-      "prev_close": 9.89,
-      "change_pct": 1.01,
-      "volume": 109640,
-      "session_date": "2026-12-10"
+      "price": 9.81,
+      "prev_close": 9.99,
+      "change_pct": -1.8,
+      "volume": 46653,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "LCSW.CA",
       "name": "Lecico Egypt",
       "name_ar": "ليسيكو مصر",
-      "price": 37.6,
-      "prev_close": 38.45,
-      "change_pct": -2.21,
-      "volume": 240143,
-      "session_date": "2026-12-10"
+      "price": 34.75,
+      "prev_close": 37.6,
+      "change_pct": -7.58,
+      "volume": 884862,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "EFIC.CA",
       "name": "Egyptian Financial & Industrial",
       "name_ar": "المالية والصناعية المصرية",
-      "price": 152.1,
-      "prev_close": 153.2,
-      "change_pct": -0.72,
-      "volume": 14155,
-      "session_date": "2026-12-10"
+      "price": 147.42,
+      "prev_close": 152.1,
+      "change_pct": -3.08,
+      "volume": 35756,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SPIN.CA",
       "name": "Alexandria Spinning & Weaving (Spinalex)",
       "name_ar": "الإسكندرية للغزل والنسيج",
-      "price": 15.1,
-      "prev_close": 15.11,
-      "change_pct": -0.07,
-      "volume": 98490,
-      "session_date": "2026-12-10"
+      "price": 14.71,
+      "prev_close": 15.1,
+      "change_pct": -2.58,
+      "volume": 146971,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "MOIL.CA",
       "name": "Maridive & Oil Services",
       "name_ar": "ماريديف وخدمات البترول",
-      "price": 0.67,
-      "prev_close": 0.68,
-      "change_pct": -1.47,
-      "volume": 164472,
-      "session_date": "2026-12-10"
+      "price": 0.664,
+      "prev_close": 0.67,
+      "change_pct": -0.9,
+      "volume": 64596,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "IDRE.CA",
       "name": "Ismailia Development & Real Estate",
       "name_ar": "الإسماعيلية للتنمية والاستثمار العقاري",
-      "price": 40.18,
-      "prev_close": 39.23,
-      "change_pct": 2.42,
-      "volume": 206865,
-      "session_date": "2026-12-10"
+      "price": 39.25,
+      "prev_close": 40.18,
+      "change_pct": -2.31,
+      "volume": 86729,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "CIEB.CA",
       "name": "Credit Agricole Egypt",
       "name_ar": "بنك كريدي أجريكول مصر",
-      "price": 23.53,
-      "prev_close": 23.47,
-      "change_pct": 0.26,
-      "volume": 105512,
-      "session_date": "2026-12-10"
+      "price": 23.41,
+      "prev_close": 23.53,
+      "change_pct": -0.51,
+      "volume": 59205,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "HDBK.CA",
       "name": "Housing & Development Bank",
       "name_ar": "بنك التعمير والإسكان",
-      "price": 99.24,
-      "prev_close": 99.95,
-      "change_pct": -0.71,
-      "volume": 246676,
-      "session_date": "2026-12-10"
+      "price": 98.14,
+      "prev_close": 99.24,
+      "change_pct": -1.11,
+      "volume": 104278,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SDTI.CA",
       "name": "Sharm Dreams for Touristic Investment",
       "name_ar": "شرم دريمز للاستثمار السياحي",
-      "price": 87.97,
-      "prev_close": 88.37,
-      "change_pct": -0.45,
-      "volume": 172995,
-      "session_date": "2026-12-10"
+      "price": 88.25,
+      "prev_close": 87.97,
+      "change_pct": 0.32,
+      "volume": 340541,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "SUGR.CA",
       "name": "Delta Sugar",
       "name_ar": "الدلتا للسكر",
-      "price": 55.33,
-      "prev_close": 54.9,
-      "change_pct": 0.78,
-      "volume": 436364,
-      "session_date": "2026-12-10"
+      "price": 53.5,
+      "prev_close": 55.33,
+      "change_pct": -3.31,
+      "volume": 463798,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "GMCI.CA",
@@ -820,28 +820,28 @@
       "price": 1.49,
       "prev_close": 1.49,
       "change_pct": 0.0,
-      "volume": 44175,
-      "session_date": "2026-12-10"
+      "volume": 140651,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "MPCI.CA",
       "name": "Memphis Pharmaceuticals & Chemical Industries",
       "name_ar": "ممفيس للأدوية والصناعات الكيماوية",
-      "price": 317.1,
-      "prev_close": 317.19,
-      "change_pct": -0.03,
-      "volume": 312233,
-      "session_date": "2026-12-10"
+      "price": 307.15,
+      "prev_close": 317.1,
+      "change_pct": -3.14,
+      "volume": 252084,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ARCC.CA",
       "name": "Arabian Cement",
       "name_ar": "الأسمنت العربية",
-      "price": 63.33,
-      "prev_close": 64.5,
-      "change_pct": -1.81,
-      "volume": 1206178,
-      "session_date": "2026-12-10"
+      "price": 62.79,
+      "prev_close": 63.33,
+      "change_pct": -0.85,
+      "volume": 608189,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "FIRE.CA",
@@ -850,128 +850,128 @@
       "price": 4.14,
       "prev_close": 4.14,
       "change_pct": 0.0,
-      "volume": 29296,
-      "session_date": "2026-12-10"
+      "volume": 16475,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "DOMT.CA",
       "name": "Arabian Food Industries (Domty)",
       "name_ar": "العربية للصناعات الغذائية - دومتي",
-      "price": 23.86,
-      "prev_close": 23.79,
-      "change_pct": 0.29,
-      "volume": 20978,
-      "session_date": "2026-12-10"
+      "price": 23.94,
+      "prev_close": 23.86,
+      "change_pct": 0.34,
+      "volume": 13730,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "DAPH.CA",
       "name": "Development & Engineering Consultants",
       "name_ar": "الاستشاريون للتطوير والهندسة",
-      "price": 83.96,
-      "prev_close": 84.41,
-      "change_pct": -0.53,
-      "volume": 49275,
-      "session_date": "2026-12-10"
+      "price": 81.61,
+      "prev_close": 83.96,
+      "change_pct": -2.8,
+      "volume": 64949,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ASCM.CA",
       "name": "ASEC Mining (ASCOM)",
       "name_ar": "أسيك للتعدين - أسكوم",
-      "price": 53.44,
-      "prev_close": 53.87,
+      "price": 53.01,
+      "prev_close": 53.44,
       "change_pct": -0.8,
-      "volume": 169651,
-      "session_date": "2026-12-10"
+      "volume": 236197,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "AFDI.CA",
       "name": "Al Ahly for Development & Investment",
       "name_ar": "الأهلي للتنمية والاستثمار",
-      "price": 50.15,
-      "prev_close": 49.0,
-      "change_pct": 2.35,
-      "volume": 95934,
-      "session_date": "2026-12-10"
+      "price": 48.45,
+      "prev_close": 50.15,
+      "change_pct": -3.39,
+      "volume": 67810,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ROTO.CA",
       "name": "Rowad Tourism",
       "name_ar": "رواد السياحة",
-      "price": 31.63,
-      "prev_close": 31.38,
-      "change_pct": 0.8,
-      "volume": 120467,
-      "session_date": "2026-12-10"
+      "price": 31.05,
+      "prev_close": 31.63,
+      "change_pct": -1.83,
+      "volume": 51554,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "BIOC.CA",
       "name": "GlaxoSmithKline Egypt",
       "name_ar": "جلاكسو سميثكلاين مصر",
-      "price": 337.82,
-      "prev_close": 335.01,
-      "change_pct": 0.84,
-      "volume": 148674,
-      "session_date": "2026-12-10"
+      "price": 321.61,
+      "prev_close": 337.82,
+      "change_pct": -4.8,
+      "volume": 128717,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "ECAP.CA",
       "name": "Al Ezz Ceramics & Porcelain (Gemma)",
       "name_ar": "العز للسيراميك والبورسلين - چemma",
-      "price": 27.08,
-      "prev_close": 27.39,
-      "change_pct": -1.13,
-      "volume": 19318,
-      "session_date": "2026-12-10"
+      "price": 26.71,
+      "prev_close": 27.08,
+      "change_pct": -1.37,
+      "volume": 28917,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "AALR.CA",
       "name": "General Co. for Land Reclamation & Development",
       "name_ar": "العامة لاستصلاح الأراضي والتنمية",
-      "price": 222.64,
-      "prev_close": 222.3,
-      "change_pct": 0.15,
-      "volume": 92664,
-      "session_date": "2026-12-10"
+      "price": 214.12,
+      "prev_close": 222.64,
+      "change_pct": -3.83,
+      "volume": 20452,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "INFI.CA",
       "name": "Ismailia National Food Industries",
       "name_ar": "الإسماعيلية الوطنية للصناعات الغذائية",
-      "price": 141.82,
-      "prev_close": 146.9,
-      "change_pct": -3.46,
-      "volume": 711483,
-      "session_date": "2026-12-10"
+      "price": 134.7,
+      "prev_close": 141.82,
+      "change_pct": -5.02,
+      "volume": 276336,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "MBSC.CA",
       "name": "Misr Beni Suef Cement",
       "name_ar": "أسمنت مصر بني سويف",
-      "price": 320.3,
-      "prev_close": 321.23,
-      "change_pct": -0.29,
-      "volume": 36726,
-      "session_date": "2026-12-10"
+      "price": 310.65,
+      "prev_close": 320.3,
+      "change_pct": -3.01,
+      "volume": 54092,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "FAIT.CA",
       "name": "Faisal Islamic Bank of Egypt",
       "name_ar": "بنك فيصل الإسلامي المصري",
-      "price": 48.04,
-      "prev_close": 48.01,
-      "change_pct": 0.06,
-      "volume": 21182,
-      "session_date": "2026-12-10"
+      "price": 48.08,
+      "prev_close": 48.04,
+      "change_pct": 0.08,
+      "volume": 31664,
+      "session_date": "2026-12-13"
     },
     {
       "symbol": "AJWA.CA",
       "name": "Ajwa for Food Industries",
       "name_ar": "أجوا للصناعات الغذائية",
-      "price": 305.05,
-      "prev_close": 305.82,
-      "change_pct": -0.25,
-      "volume": 15687,
-      "session_date": "2026-12-10"
+      "price": 315.54,
+      "prev_close": 305.05,
+      "change_pct": 3.44,
+      "volume": 85223,
+      "session_date": "2026-12-13"
     }
   ]
 }
