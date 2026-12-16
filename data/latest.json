@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:12:20+00:00",
+  "updated_at": "2026-12-16T02:26:46+00:00",
   "session_date": "2026-12-14",
   "demo": false,
   "stocks": [
@@ -287,7 +287,11 @@
       "symbol": "CERA.CA",
       "name": "Arab Ceramics (Aracemco)",
       "name_ar": "العربية للسيراميك - أراسيمكو",
-      "error": "only 0 daily bar(s) available"
+      "price": 0.912,
+      "prev_close": 0.961,
+      "change_pct": -5.1,
+      "volume": 16968303,
+      "session_date": "2026-12-14"
     },
     {
       "symbol": "GDWA.CA",
