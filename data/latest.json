@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:20:30+00:00",
+  "updated_at": "2026-12-17T22:16:57+00:00",
   "session_date": "2026-12-16",
   "demo": false,
   "stocks": [
@@ -247,7 +247,11 @@
       "symbol": "GBCO.CA",
       "name": "GB Corp",
       "name_ar": "جي بي كورب",
-      "error": "only 0 daily bar(s) available"
+      "price": 18.4,
+      "prev_close": 18.73,
+      "change_pct": -1.76,
+      "volume": 2376208,
+      "session_date": "2026-12-16"
     },
     {
       "symbol": "EAST.CA",
