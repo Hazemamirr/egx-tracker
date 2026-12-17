@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:21:47+00:00",
+  "updated_at": "2026-12-17T00:23:02+00:00",
   "session_date": "2026-12-15",
   "demo": false,
   "stocks": [
@@ -17,7 +17,11 @@
       "symbol": "HRHO.CA",
       "name": "EFG Hermes Holding",
       "name_ar": "المجموعة المالية هيرميس",
-      "error": "only 0 daily bar(s) available"
+      "price": 25.24,
+      "prev_close": 24.41,
+      "change_pct": 3.4,
+      "volume": 3194448,
+      "session_date": "2026-12-15"
     },
     {
       "symbol": "SWDY.CA",
