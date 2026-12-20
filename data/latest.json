@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:56:31+00:00",
+  "updated_at": "2026-12-20T12:31:44+00:00",
   "session_date": "2026-12-17",
   "demo": false,
   "stocks": [
@@ -347,11 +347,7 @@
       "symbol": "NCCW.CA",
       "name": "Nasr Company for Civil Works",
       "name_ar": "النصر للأعمال المدنية",
-      "price": 5.27,
-      "prev_close": 5.35,
-      "change_pct": -1.5,
-      "volume": 1775036,
-      "session_date": "2026-12-17"
+      "error": "only 0 daily bar(s) available"
     },
     {
       "symbol": "MASR.CA",
