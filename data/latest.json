@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:01:01+00:00",
+  "updated_at": "2026-12-24T23:06:04+00:00",
   "session_date": "2026-12-23",
   "demo": false,
   "stocks": [
@@ -87,11 +87,7 @@
       "symbol": "CLHO.CA",
       "name": "Cleopatra Hospital Company",
       "name_ar": "مستشفى كليوباترا",
-      "price": 12.89,
-      "prev_close": 12.7,
-      "change_pct": 1.5,
-      "volume": 858750,
-      "session_date": "2026-12-23"
+      "error": "only 0 daily bar(s) available"
     },
     {
       "symbol": "PHDC.CA",
