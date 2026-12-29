@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:53:04+00:00",
+  "updated_at": "2026-12-29T02:00:11+00:00",
   "session_date": "2026-12-27",
   "demo": false,
   "stocks": [
@@ -107,7 +107,11 @@
       "symbol": "JUFO.CA",
       "name": "Juhayna Food Industries",
       "name_ar": "جهينة للصناعات الغذائية",
-      "error": "only 0 daily bar(s) available"
+      "price": 20.8,
+      "prev_close": 20.21,
+      "change_pct": 2.92,
+      "volume": 1796709,
+      "session_date": "2026-12-27"
     },
     {
       "symbol": "ORWE.CA",
